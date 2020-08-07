@@ -1,4 +1,4 @@
-## 2.3 롬복 소개 및 설치하기
+## 2.3 롬복 소개 및 설치하기 단계에서..
 롬복 플러그인을 설치하기 위해  
 build.gradle의 dependency에 `compile('org.projectlombok:lombok')`을 추가해야된다.
 
