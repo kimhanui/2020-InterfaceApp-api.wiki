@@ -3,6 +3,10 @@
 # 핵심
 - Get요청시에는 @DateTimeFormat
 - Post 요청, ResponseBody에서는 @JsonFormat
+    ```java
+    @JsonFormat(shape = JsonFormat.Shape.STRING, pattern = "yyyy-MM-dd'T'HH:mm", timezone = "Asiz/Seoul")
+    private LocalDateTime modifiedDate;
+    ```
 - Post 요청시에도 @DateTimeFormat이 적용될 수 있으나, @JsonFormat이 지정되어 있지 않을때만 가능하다.
 - Spring Boot 2.0에서는 JSR 310이 기본 의존성에 포함되어있다.
 
