@@ -8,7 +8,6 @@ jawsDB의 mariaDB를 add-on으로 추가할 때 도움 받았던 링크들
 ```
 heroku git:remote -a interface-app-dev
 heroku git:remote -a interface-app
-
 ```
 ## jawsDB(mariaDB) 추가
 > https://blog.jungbin.kim/service/2019/03/02/deploy-mariadb-heroku.html
